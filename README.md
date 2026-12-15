@@ -1,5 +1,5 @@
 # Clean-Browser
-CleanBrowser is made for simplity and privacy. No ai in the browser. Ad and tracking block, Clear data on exit, No search history, search engine hotswap and many more. Scheduled Release January 2027. Hope you will like it
+CleanBrowser is made for simplcity and privacy. No ai in the browser. Ad and tracking block, Clear data on exit, No search history, search engine hotswap and many more. Scheduled Release January 2027. Hope you will like it
 
 
 
